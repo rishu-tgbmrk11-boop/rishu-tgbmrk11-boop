@@ -79,7 +79,7 @@ System-prompt engineering for a **Qwen3-1.7B** tool-using agent, measured versio
 </tr>
 </table>
 
-<sub>More: [Resolve AI](https://github.com/rishu-tgbmrk11-boop/Resolve-AI) (tool-calling support agent) · [Research Agent](https://github.com/rishu-tgbmrk11-boop/Research_Agent_level_1) (planning-pattern web researcher)</sub>
+**More, with live demos:** [Resolve AI](https://github.com/rishu-tgbmrk11-boop/Resolve-AI) (tool-calling support agent) · [🚀 try it](https://resolve-ai-customer-service.streamlit.app/) &nbsp;|&nbsp; [Research Agent](https://github.com/rishu-tgbmrk11-boop/Research_Agent_level_1) (planning-pattern web researcher) · [🚀 try it](https://researchagentlevel1.streamlit.app/)
 
 ## 🛠️ Toolbox
 
